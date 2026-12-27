@@ -95,15 +95,6 @@ Once GitHub Pages is enabled and the workflow succeeds, open the Pages URL shown
 - [GitHub Pages](https://pages.github.com/)
 - [GitHub Actions](https://github.com/features/actions)
 
-## 📚 README Inspiration
-
-The documentation structure—overview, features, controls, setup, and project files—was informed by examples from other GitHub game projects:
-
-- [olincollege/DungeonCrawler](https://github.com/olincollege/DungeonCrawler) — Python/Pygame dungeon-game overview and setup sections.
-- [gracemcken/the-cave](https://github.com/gracemcken/the-cave) — text-adventure project documentation structure.
-
-These links are documentation references; this project's game code and story are maintained in this repository.
-
 ---
 
 Have fun exploring **GHOST**!
